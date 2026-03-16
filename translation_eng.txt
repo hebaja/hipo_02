@@ -1,1 +1,39 @@
+Platforms:
+        -> Responsive Web (Main): Easy access on school desktops and mobile devices of players.
+        -> Administrative Dashboard: Dedicated interface for educators to monitor class performance and progress in real time.
 
+Target Audience:
+        -> Age range: 18 to 30 years (focus on engagement through challenges and status).
+        -> Profile: Students and art enthusiasts with an "Achiever" profile (those who seek to complete 100% of tasks and collect rewards).
+        -> Accessibility: Support for screen readers, subtitles, and keyboard navigation for quizzes.
+
+Game History Summary:
+The player is an initiate in a secret "Cultural Order". To become a Master of Arts, they must ascend the Tower of Eras. Each floor of the tower represents a historical period or artistic movement (Baroque, Modernism, etc.). Only those who demonstrate impeccable knowledge can climb, while a single mistake sends them back to the beginning of the floor, testing their resilience and focus.
+
+Gameplay:
+        -> Genre: Vertical Progression / Educational Quiz.
+        -> Cameras: 2D vertical interface (tower or timeline style).
+        -> Level Structure: Divided by "Floors" or "Eras". Example:
+                Floor 1: Baroque Art.
+                Floor 2: Modernism.
+                Floor 3: Contemporary Art.
+        -> Basic Mechanics:
+                * Contextual Quiz: 3 to 5 quick questions linked directly to a displayed work or context.
+                * Error Risk: If you miss a single question, the player must restart the track of the current level (light permadeath mechanic).
+                * Progression: Collection: When winning a level, the player unlocks the artwork/artist card in their personal gallery.
+                * Badges/Medals: Mastery seals granted upon completing eras without errors.
+                * Rewards: Constant visual progress bar and the "Era Medal" shareable on social media.
+
+Sales Differentiators:
+        -> High Retention through Challenge: The restart-on-error mechanic creates a sense of urgency and real reward for mastery.
+        -> Educational Curation: High-quality content integrated directly into gameplay, not just as an "attachment".
+        -> Social Status: The badge system and collectible gallery encourage healthy competition among students.
+
+Competing Products:
+        -> Duolingo: For the vertical track structure and feeling of "offensive".
+        -> Kahoot: For the agility of quizzes, but with a more individual and historical focus.
+        -> Brilliant.org: For teaching complex concepts through fast interactions.
+
+References:
+        -> Visual: Clean interface design (Material Design style) with stylized historical illustrations.
+        -> Mechanic: "Staircase" trivia games where errors penalize climbing.
